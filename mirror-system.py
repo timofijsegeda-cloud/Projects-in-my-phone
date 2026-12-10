@@ -1,3 +1,3 @@
 import subprocess
 
-check = subprocess.run(['checkupdates'], capture_output=True, text=True)
+subprocess.run(['pkg', 'update', '&&', 'pkg', 'upgrade', '-y'])
